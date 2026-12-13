@@ -1,3 +1,5 @@
+![](screenshot-showing-host-avr-toolchain.png)
+
 # PlatformIO-HostAVR
 
 PlatformIO builds AVR firmware with its own avr-gcc 7.3.0. PlatformIO-HostAVR replaces that toolchain with the avr-gcc of your host system, for example 16.x in `/usr/bin`. This is an unofficial personal project, not affiliated with PlatformIO Labs.
