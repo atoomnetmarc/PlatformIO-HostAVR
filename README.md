@@ -6,7 +6,7 @@ PlatformIO builds AVR firmware with its own avr-gcc 7.3.0. PlatformIO-HostAVR re
 
 ## What you get
 
-- A shell script that creates a `toolchain-atmelavr` shim package in `$HOME/.local/share/platformio-hostavr` (override path with `HOST_TOOLCHAIN`) with symlinks to the host tools.
+- A shell script that creates a `toolchain-atmelavr` shim package with symlinks to the host tools. The default location is `$HOME/.local/share/platformio-hostavr`. Set `HOST_TOOLCHAIN` to use a different path.
 - The `atmelavr` platform stays the same. Only the compiler changes.
 - One `platform_packages` line per env, so host and PlatformIO toolchains can exist next to each other.
 - A [guide](docs/guide.md) that explains how PlatformIO finds the toolchain, an alternative with a `pre:` script, and notes for upgrading GCC.

@@ -14,7 +14,13 @@ Step 3 only looks at the directory, not at the binaries. A directory with the co
 
 ## Requirements
 
-A complete host AVR toolchain. On Arch: `pacman -S avr-gcc avr-libc avr-binutils`. On Debian/Ubuntu: `apt install gcc-avr avr-libc binutils-avr`. On Fedora: `dnf install avr-gcc avr-libc avr-binutils`.
+You need a complete host AVR toolchain. Install it with the package manager of your distribution:
+
+- Arch: `pacman -S avr-gcc avr-libc avr-binutils`
+- Debian/Ubuntu: `apt install gcc-avr avr-libc binutils-avr`
+- Fedora: `dnf install avr-gcc avr-libc avr-binutils`
+
+The toolchain contains these files:
 
 ```
 /usr/bin/avr-gcc avr-g++ avr-as avr-ld avr-ar avr-ranlib
